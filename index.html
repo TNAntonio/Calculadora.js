@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Calculadora | TN</title>
+</head>
+<body>
+    <h1>Calculadora | TN</h1>
+    <div class="calculadora">
+        <input type="text" disabled id="display" value="">
+        <div class="botao">
+        <button onclick="limpar('C')">C</button>
+        <button onclick="remover('<')"><</button>
+        <button onclick="inserir('/')">/</button>
+        <button onclick="inserir('*')">*</button>
+        <button onclick="inserir('7')">7</button>
+        <button onclick="inserir('8')">8</button>
+        <button onclick="inserir('9')">9</button>
+        <button onclick="inserir('-')">-</button>
+        <button onclick="inserir('4')">4</button>
+        <button onclick="inserir('5')">5</button>
+        <button onclick="inserir('6')">6</button>
+        <button onclick="inserir('+')">+</button> 
+        <button onclick="inserir('1')">1</button>
+        <button onclick="inserir('2')">2</button>
+        <button onclick="inserir('3')">3</button>
+        <button class="btn0" onclick="inserir('0')">0</button>
+        <button onclick="inserir('.')">.</button> 
+        <button class="btn-res" onclick="resultado('=')">=</button>  
+        </div>
+    </div>
+    <footer>
+        <p>&copy; Antonio Rodrigues</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
